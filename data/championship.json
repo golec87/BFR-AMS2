@@ -269,6 +269,30 @@
     },
     {
       "driver": "Dom",
+      "round": 5,
+      "qualifying": 1,
+      "race1": 1,
+      "race2": null,
+      "bonuses": {}
+    },
+    {
+      "driver": "Michal",
+      "round": 5,
+      "qualifying": 2,
+      "race1": 2,
+      "race2": null,
+      "bonuses": {}
+    },
+    {
+      "driver": "Craig",
+      "round": 5,
+      "qualifying": 3,
+      "race1": 3,
+      "race2": null,
+      "bonuses": {}
+    },
+    {
+      "driver": "Dom",
       "round": 6,
       "qualifying": 1,
       "race1": 1,
