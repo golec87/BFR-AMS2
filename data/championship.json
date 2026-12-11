@@ -324,6 +324,48 @@
       "race1": 4,
       "race2": null,
       "bonuses": {}
+    },
+    {
+      "driver": "Michal",
+      "round": 7,
+      "qualifying": 2,
+      "race1": 1,
+      "race2": null,
+      "bonuses": {
+        "fastestLap": true,
+        "mostGained": true,
+        "ahead5AI": true,
+        "beatLeader": true
+      }
+    },
+    {
+      "driver": "Dom",
+      "round": 7,
+      "qualifying": 1,
+      "race1": 2,
+      "race2": null,
+      "bonuses": {
+        "ahead5AI": true
+      }
+    },
+    {
+      "driver": "Craig",
+      "round": 7,
+      "qualifying": 4,
+      "race1": 3,
+      "race2": null,
+      "bonuses": {
+        "mostGained": true,
+        "ahead5AI": true
+      }
+    },
+    {
+      "driver": "Marcin",
+      "round": 7,
+      "qualifying": 3,
+      "race1": 4,
+      "race2": null,
+      "bonuses": {}
     }
   ]
 }
